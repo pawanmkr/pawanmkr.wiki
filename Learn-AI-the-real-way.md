@@ -3,7 +3,7 @@
 ## Phase 1: Foundation (1-2 months)
 
 ### Python Fundamentals
-- [ ] Python basics review (data types, loops, functions)
+- [x] Python basics review (data types, loops, functions)
   - **Exercise**: Write a function to find prime numbers in a range
 - [ ] File handling and error handling
   - **Exercise**: Create a log file parser that handles missing files gracefully
